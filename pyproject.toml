@@ -14,10 +14,10 @@ packages = [
 
 [tool.poetry.dependencies]
 python = "^3.10"
-frozendict = "^2.3.8"
+frozendict = "^2.5.1"
 psycopg2-binary = "^2.9.13"
-sqlalchemy = "^1.4.49"
-GeoAlchemy2 = "*"
+sqlalchemy = "^1.4.54"
+GeoAlchemy2 = "~0.15.2"
 
 [tool.poetry.dev-dependencies]
 pytest = "*"
