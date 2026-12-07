@@ -13,9 +13,9 @@ packages = [
 ]
 
 [tool.poetry.dependencies]
-python = "^3.9"
+python = "^3.10"
 frozendict = "^2.3.8"
-psycopg2-binary = "^2.7.7"
+psycopg2-binary = "^2.9.13"
 sqlalchemy = "^1.4.49"
 GeoAlchemy2 = "*"
 
